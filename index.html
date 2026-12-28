@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bricks &amp; Mortar | Never Lucky Studio</title>
+    <meta
+      name="description"
+      content="Brick and mortar stores might be dying, but not your toy brick shop. Stock, build and break down sets. Crack blind boxes to collect or sell over 4,500 figs."
+    />
+    <meta property="og:title" content="Bricks &amp; Mortar" />
+    <meta property="og:image" content="https://playbricksandmortar.com/img/capsule.png" />
+    <link rel="icon" href="img/icon.png" />
+    <style>
+      @font-face {
+        font-family: Coustard;
+        src: url(fonts/coustard-900-latin.woff2) format('woff2');
+        font-weight: 900;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'M PLUS Rounded 1c';
+        src: url(fonts/mplus-rounded-400-latin.woff2) format('woff2');
+        font-weight: 400;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'M PLUS Rounded 1c';
+        src: url(fonts/mplus-rounded-800-latin.woff2) format('woff2');
+        font-weight: 800;
+        font-display: swap;
+      }
+      :root {
+        --red: #c9301a;
+        --deep: #5a1208;
+        --orange: #f0791e;
+        --cream: #fff1d6;
+        --ink: #2a0d12;
+        --yellow: #ffc83a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: 'M PLUS Rounded 1c', system-ui, sans-serif;
+        color: var(--cream);
+        background: var(--deep);
+        line-height: 1.5;
+      }
+      .rays {
+        background: repeating-conic-gradient(
+          from 0deg at 50% 0%,
+          var(--red) 0deg 9deg,
+          #b3260f 9deg 18deg
+        );
+        padding: 28px 20px 56px;
+      }
+      .wrap {
+        max-width: 980px;
+        margin: 0 auto;
+      }
+      .capsule {
+        display: block;
+        width: 100%;
+        border-radius: 14px;
+        border: 5px solid var(--ink);
+        box-shadow: 0 10px 0 var(--ink);
+      }
+      .pitch {
+        margin: 40px auto 0;
+        max-width: 720px;
+        text-align: center;
+        font-size: 1.3rem;
+        font-weight: 800;
+        text-wrap: balance;
+      }
+      .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        justify-content: center;
+        margin-top: 28px;
+      }
+      .button {
+        font-family: Coustard, serif;
+        font-size: 1.25rem;
+        color: var(--ink);
+        background: var(--yellow);
+        text-decoration: none;
+        padding: 12px 26px;
+        border-radius: 12px;
+        border: 4px solid var(--ink);
+        box-shadow: 0 6px 0 var(--ink);
+      }
+      .button:hover,
+      .button:focus-visible {
+        transform: translateY(2px);
+        box-shadow: 0 4px 0 var(--ink);
+      }
+      .button.soon {
+        background: var(--cream);
+        opacity: 0.85;
+        pointer-events: none;
+      }
+      .shots {
+        background: var(--deep);
+        padding: 48px 20px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+      .grid img {
+        display: block;
+        width: 100%;
+        border-radius: 10px;
+        border: 4px solid var(--ink);
+      }
+      footer {
+        background: var(--ink);
+        text-align: center;
+        padding: 26px 20px;
+        font-size: 0.95rem;
+      }
+      footer a {
+        color: var(--yellow);
+      }
+      @media (max-width: 640px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        .pitch {
+          font-size: 1.1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="rays">
+        <div class="wrap">
+          <h1 style="margin: 0">
+            <img
+              class="capsule"
+              src="img/capsule.png"
+              alt="Bricks &amp; Mortar: The Toy Brick Shop Simulator"
+            />
+          </h1>
+          <p class="pitch">
+            Brick and mortar stores might be dying, but not your toy brick shop. Stock, build and
+            break down sets. Crack blind boxes to collect or sell over 4,500 figs. Outbid rivals at
+            auction, hire staff and throw parties to grow your shop and dominate the market.
+          </p>
+          <div class="buttons">
+            <a class="button" href="https://discord.gg/tZHKu899Wq">Join the Discord</a>
+            <span class="button soon">Steam page coming soon</span>
+          </div>
+        </div>
+      </section>
+      <section class="shots">
+        <div class="wrap grid">
+          <img src="img/03-floor-wide.png" alt="The whole shop, busy with shoppers" />
+          <img src="img/04-floor-close.png" alt="Shoppers talking on the shop floor" />
+          <img src="img/05-register.png" alt="Ringing up a basket at the register" />
+          <img src="img/07-fig-book.png" alt="The fig book" />
+        </div>
+      </section>
+    </main>
+    <footer>© 2026 Never Lucky Studio</footer>
+  </body>
+</html>
